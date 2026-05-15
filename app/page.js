@@ -54,7 +54,7 @@ export default function Home() {
   }
 
   useEffect(() => {
-    // Define um intervalo, eexcuta y apaga ele a cada segundo
+    // Define um intervalo, executa e apaga ele a cada segundo
     const interval = setInterval(() => {
             atualizarHorário()
         }, 1000);

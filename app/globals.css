@@ -56,7 +56,7 @@ a {
 
 
 /*MOVER*/
-
+/*este e control the size*/
 .bg{
     --sz: 20px;
     --sz2: calc(var(--sz) * 10);
